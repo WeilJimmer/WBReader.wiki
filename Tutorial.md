@@ -4,7 +4,7 @@
 
 # 輕點感應區
 ## 下圖展示您「輕點一下」的區域將會觸發何種事件
-![](https://wbreader.weil.app.wbftw.org/images/03.png)
+![](http://wbreader.weil.app.wbftw.org/images/03.png)
 
 # 旋轉螢幕
 ## 先開啟一本書籍，然後「輕點一下」螢幕正中央，再點一下右上角的旋轉按鈕。

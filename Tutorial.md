@@ -1,18 +1,18 @@
 # 添加檔案
-![](http://wbreader.weil.app.wbftw.org/images/01.png)
-![](http://wbreader.weil.app.wbftw.org/images/02.png)
+![](https://wbreader.weil.app.wbftw.org/images/01.png)
+![](https://wbreader.weil.app.wbftw.org/images/02.png)
 
 # 輕點感應區
 ## 下圖展示您「輕點一下」的區域將會觸發何種事件
-![](http://wbreader.weil.app.wbftw.org/images/03.png)
+![](https://wbreader.weil.app.wbftw.org/images/03.png)
 
 # 旋轉螢幕
 ## 先開啟一本書籍，然後「輕點一下」螢幕正中央，再點一下右上角的旋轉按鈕。
-![](http://wbreader.weil.app.wbftw.org/images/04.png)
+![](https://wbreader.weil.app.wbftw.org/images/04.png)
 
 # TXT 目錄
 ## 先開啟一本書籍，然後「輕點一下」螢幕正中央，再點一下「目錄」，將會有許多目錄偵測方法。
-![](http://wbreader.weil.app.wbftw.org/images/05.png)
+![](https://wbreader.weil.app.wbftw.org/images/05.png)
 ### 關鍵字搜尋法(第x章|x話)
 
 正規表示法：`^.*[ 　]*(第|[0-9]+).{1,7}[章節节集話话].*$`

@@ -2,7 +2,7 @@
 ![](http://wbreader.weil.app.wbftw.org/images/01.png)
 ![](http://wbreader.weil.app.wbftw.org/images/02.png)
 
-# 翻頁感應區
+# 輕點感應區
 ## 下圖展示您「輕點一下」的區域將會觸發何種事件
 ![](http://wbreader.weil.app.wbftw.org/images/03.png)
 

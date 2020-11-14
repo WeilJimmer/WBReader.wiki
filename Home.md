@@ -1,1 +1,1 @@
-Welcome to the WBReader wiki!
+[新手教學](https://github.com/WeilJimmer/WBReader/wiki/Tutorial)

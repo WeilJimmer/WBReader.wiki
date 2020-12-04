@@ -10,6 +10,14 @@
 ## 先開啟一本書籍，然後「輕點一下」螢幕正中央，再點一下右上角的旋轉按鈕。
 ![](https://wbreader.weil.app.wbftw.org/images/04.png)
 
+# 簡繁轉換
+## 先到書籍列表，對想轉換的「一本」書籍「長按」，再點右上角「三個點」，從選單中選「簡轉繁」或「繁轉簡」即可。
+![](https://wbreader.weil.app.wbftw.org/images/06.png)
+![](https://wbreader.weil.app.wbftw.org/images/07.png)
+## ※不可選取超過一本書，否則不會有簡繁轉換的選項。
+![](https://wbreader.weil.app.wbftw.org/images/08.png)
+![](https://wbreader.weil.app.wbftw.org/images/09.png)
+
 # TXT 目錄
 ## 先開啟一本書籍，然後「輕點一下」螢幕正中央，再點一下「目錄」，將會有許多目錄偵測方法。
 ![](https://wbreader.weil.app.wbftw.org/images/05.png)
